@@ -57,6 +57,10 @@ class SecurityRolesType extends AbstractType
 
             'securityRoles' => static fn (Options $options, $parentChoices) => empty($parentChoices) ? $securityRoles : [],
 
+            // Project overrides: translations/GlavwebSecurityBundle.ru.yaml
+            'translation_domain' => 'GlavwebSecurityBundle',
+            'choice_translation_domain' => 'GlavwebSecurityBundle',
+
             'data_class' => null,
         ]);
     }
